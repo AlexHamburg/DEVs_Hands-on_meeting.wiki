@@ -1,0 +1,16 @@
+# Inhalt
+Für alle Entwickler findet jeweils am Wochenende von 12:00-17:30 Uhr, ein „Hands-On Workshop“ statt.
+
+Jeder Entwickler soll einen Workshop vorbereiten und leiten. Inhalt ist jeweils ein interessantes technisches Thema, welches vorher mit allen anderen Entwicklern abgestimmt wird. Themenvorschläge können jederzeit hier eingetragen werden. Ideen für zukünftige Workshops können ebenfalls hier oder in der entsprechenden WhatsApp-Gruppe eingetragen werden.
+
+# Tagesplanung
+
+12:00-13:30     Präsentation (max. 2 Std.)
+
+13:30-14:00	Mittagessen
+
+14:00-17:30	Bearbeitung einer/mehrerer kleiner Programmieraufgaben zum Thema (Alle haben Ihren Notebook dabei!)
+
+# Termine
+* 07.10.2018 - Sascha - Thema: "Data Science mit Python: ANN, CNN"
+
