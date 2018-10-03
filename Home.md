@@ -12,5 +12,5 @@ Jeder Entwickler soll einen Workshop vorbereiten und leiten. Inhalt ist jeweils 
 14:00-17:30	Bearbeitung einer/mehrerer kleiner Programmieraufgaben zum Thema (Alle haben Ihren Notebook dabei!)
 
 # Termine
-* 07.10.2018 - Sascha - Thema: "Data Science mit Python: ANN, CNN"
+* 07.10.2018 - Sascha - Thema: "Data Science mit Python: ANN, CNN" - Link: [Projekt](https://github.com/AlexHamburg/DEVs_Hands-on_meeting/tree/master/Data%20Science%20mit%20Python%20ANN%2C%20CNN)
 
