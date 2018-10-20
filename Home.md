@@ -13,4 +13,5 @@ Jeder Entwickler soll einen Workshop vorbereiten und leiten. Inhalt ist jeweils 
 
 # Termine
 * 07.10.2018 - Sascha - Thema: "Data Science mit Python: ANN, CNN" - Link: [Projekt](https://github.com/AlexHamburg/DEVs_Hands-on_meeting/tree/master/Data%20Science%20mit%20Python%20ANN%2C%20CNN)
+* 28.10.2018 - David - Thema: "Web-development with Nodejs, Typescript, React" - Link: [Project](https://github.com/AlexHamburg/DEVs_Hands-on_meeting/tree/master/web%20development%20with%20Nodejs%2C%20Typescript%2C%20React)
 
